@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Home() {
   return (
     <>
@@ -170,6 +172,91 @@ export default function Home() {
             </div>
 
             <div className="about-sidebar">
+              {/* Wood-framed portrait */}
+              <div style={{
+                padding: 22,
+                marginBottom: 14,
+                borderRadius: 6,
+                background: `
+                  repeating-linear-gradient(
+                    91deg,
+                    rgba(0,0,0,0) 0px, rgba(0,0,0,0) 3px,
+                    rgba(0,0,0,0.07) 3px, rgba(0,0,0,0.07) 4px,
+                    rgba(0,0,0,0) 4px, rgba(0,0,0,0) 8px,
+                    rgba(255,255,255,0.04) 8px, rgba(255,255,255,0.04) 9px,
+                    rgba(0,0,0,0) 9px, rgba(0,0,0,0) 14px,
+                    rgba(0,0,0,0.05) 14px, rgba(0,0,0,0.05) 15px
+                  ),
+                  linear-gradient(
+                    148deg,
+                    #9A6228 0%,
+                    #7A4018 10%,
+                    #B07A38 22%,
+                    #5A2E0A 34%,
+                    #9A6228 46%,
+                    #7A4018 58%,
+                    #B07A38 70%,
+                    #5A2E0A 82%,
+                    #9A6228 100%
+                  )
+                `,
+                boxShadow: `
+                  0 20px 56px rgba(0,0,0,0.88),
+                  0 6px 16px rgba(0,0,0,0.55),
+                  inset 0 3px 1px rgba(255,255,255,0.30),
+                  inset 3px 0 1px rgba(255,255,255,0.18),
+                  inset 0 -4px 1px rgba(0,0,0,0.60),
+                  inset -4px 0 1px rgba(0,0,0,0.50)
+                `,
+              }}>
+                {/* Thin gold inner bead — classic framing detail */}
+                <div style={{
+                  padding: 3,
+                  borderRadius: 3,
+                  background: 'linear-gradient(135deg, #d4a012 0%, #8a6008 40%, #c8940e 60%, #7a5006 100%)',
+                  boxShadow: 'inset 0 1px 3px rgba(0,0,0,0.5), 0 1px 0 rgba(255,255,255,0.15)',
+                }}>
+                  {/* Off-white beige mat board with bevel */}
+                <div style={{
+                  padding: 22,
+                  borderRadius: 2,
+                  background: '#ede5d0',
+                  boxShadow: `
+                    inset 0 2px 3px rgba(255,255,255,0.80),
+                    inset 2px 0 3px rgba(255,255,255,0.55),
+                    inset 0 -2px 4px rgba(0,0,0,0.20),
+                    inset -2px 0 4px rgba(0,0,0,0.16)
+                  `,
+                }}>
+                  {/* Photo fills container edge-to-edge — aspect ratio scales with width */}
+                  <div style={{ position: 'relative', overflow: 'hidden', borderRadius: 1, aspectRatio: '3/4', background: '#f5ede0' }}>
+                    <Image
+                      src="/jeff-portrait-v2.png"
+                      alt="Jeff Hall"
+                      fill
+                      sizes="(max-width: 600px) 80vw, (max-width: 900px) 50vw, 320px"
+                      style={{
+                        objectFit: 'cover',
+                        objectPosition: 'center 8%',
+                      }}
+                      priority
+                    />
+                    {/* Bevel overlay — inset shadow simulates mat cutout edge on all 4 sides */}
+                    <div style={{
+                      position: 'absolute',
+                      inset: 0,
+                      pointerEvents: 'none',
+                      boxShadow: `
+                        inset 0 7px 12px rgba(0,0,0,0.45),
+                        inset 7px 0 12px rgba(0,0,0,0.35),
+                        inset 0 -7px 12px rgba(255,255,255,0.55),
+                        inset -7px 0 12px rgba(255,255,255,0.45)
+                      `,
+                    }} />
+                  </div>
+                </div>
+                </div>
+              </div>
               <div className="about-card">
                 <div className="about-card-header">Profile</div>
                 <div className="about-card-body">
