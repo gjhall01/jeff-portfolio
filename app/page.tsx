@@ -1,69 +1,635 @@
-import Image from "next/image";
-import styles from "./page.module.css";
-
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
+    <>
+      {/* ── Nav ─────────────────────────────────────────────── */}
+      <nav className="nav">
+        <div className="nav-logo">JH</div>
+        <ul className="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#career">Career</a></li>
+          <li>
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+              className="nav-cta"
+              href="https://www.linkedin.com/in/jeff-hall-io"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+              LinkedIn ↗
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      {/* ── Hero ────────────────────────────────────────────── */}
+      <section className="hero">
+        <div className="hero-bg">
+          <div className="hero-dots" />
+          <div className="hero-glow" />
+          <div className="hero-glow-2" />
+        </div>
+
+        <div className="container hero-content">
+          <p className="hero-eyebrow animate-fade-up delay-1">
+            Salt Lake City, UT · Open to executive opportunities
           </p>
+
+          <h1 className="hero-name animate-fade-up delay-2">
+            Jeff<br />
+            <span>Hall.</span>
+          </h1>
+
+          <p className="hero-tagline animate-fade-up delay-3">
+            Building AI-powered platforms that transform how organizations work —
+            from founding a multi-tenant AI workforce product to leading data
+            engineering at scale.
+          </p>
+
+          <div className="hero-roles animate-fade-up delay-4">
+            <span className="hero-role">Engineering Executive</span>
+            <span className="hero-role-dot" />
+            <span className="hero-role">Platform Architect</span>
+            <span className="hero-role-dot" />
+            <span className="hero-role">AI Pioneer</span>
+            <span className="hero-role-dot" />
+            <span className="hero-role">3× Ironman</span>
+          </div>
+
+          <div className="hero-actions animate-fade-up delay-5">
+            <a className="btn-primary" href="#work">
+              View My Work ↓
+            </a>
+            <a
+              className="btn-secondary"
+              href="https://www.linkedin.com/in/jeff-hall-io"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn Profile ↗
+            </a>
+            <a
+              className="btn-secondary"
+              href="mailto:jeffhallj@gmail.com"
+            >
+              Get in Touch
+            </a>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="hero-scroll animate-fade-up delay-6">
+          <span className="hero-scroll-text">Scroll</span>
+          <div className="hero-scroll-line" />
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* ── Metrics Strip ───────────────────────────────────── */}
+      <section className="metrics-strip">
+        <div className="container">
+          <div className="metrics-grid">
+            <div className="metric-item">
+              <div className="metric-value">$144K</div>
+              <div className="metric-label">Annual savings delivered</div>
+            </div>
+            <div className="metric-item">
+              <div className="metric-value">250+</div>
+              <div className="metric-label">Hotel deployments</div>
+            </div>
+            <div className="metric-item">
+              <div className="metric-value">100+</div>
+              <div className="metric-label">Engineers led</div>
+            </div>
+            <div className="metric-item">
+              <div className="metric-value">2</div>
+              <div className="metric-label">Patents filed</div>
+            </div>
+            <div className="metric-item">
+              <div className="metric-value">25+</div>
+              <div className="metric-label">Years in engineering</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── About ───────────────────────────────────────────── */}
+      <section className="section" id="about">
+        <div className="container">
+          <p className="section-label">01 — About</p>
+          <div className="about-grid">
+            <div>
+              <h2 className="section-title" style={{ marginBottom: 32 }}>
+                I build platforms that give humans
+                <span style={{ color: 'var(--accent)' }}> leverage.</span>
+              </h2>
+
+              <p className="about-body">
+                Over <strong>25 years</strong> building software teams and data-driven products,
+                I&apos;ve focused on one thing: turning emerging technology into operational
+                leverage. From co-founding <strong>Air2Data</strong> — a Wi-Fi hospitality
+                platform deployed across 250+ hotels — to leading <strong>100+ engineers</strong> in
+                Beijing, I&apos;ve scaled teams and products across every phase of company growth.
+              </p>
+
+              <p className="about-body">
+                At <strong>WeLink</strong>, I replaced HubSpot with a custom Campaign Manager
+                that saved <strong>$144K per year</strong>, built with a team of two. Today,
+                as founder of <strong>jeffe.ai</strong>, I&apos;m building a multi-tenant AI
+                workforce platform that provisions autonomous AI agents with real AWS tool
+                access — giving organizations the ability to delegate complex data and
+                infrastructure work to AI.
+              </p>
+
+              <p className="about-body">
+                I believe the best engineering leaders know when to build and when to buy,
+                always measure success by business impact — not lines of code — and build
+                cultures where teams can move fast without breaking things that matter.
+              </p>
+
+              <div className="about-pillars">
+                <div className="pillar">
+                  <span className="pillar-icon">01</span>
+                  <div>
+                    <div className="pillar-title">Outcomes over output</div>
+                    <div className="pillar-desc">Engineering exists to create business value. Velocity without direction is just noise.</div>
+                  </div>
+                </div>
+                <div className="pillar">
+                  <span className="pillar-icon">02</span>
+                  <div>
+                    <div className="pillar-title">Systems that scale humans</div>
+                    <div className="pillar-desc">The best technology doesn&apos;t replace people — it multiplies what they can accomplish.</div>
+                  </div>
+                </div>
+                <div className="pillar">
+                  <span className="pillar-icon">03</span>
+                  <div>
+                    <div className="pillar-title">Move fast with guardrails</div>
+                    <div className="pillar-desc">Speed is a competitive advantage. So is trust. Great architecture delivers both.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="about-sidebar">
+              <div className="about-card">
+                <div className="about-card-header">Profile</div>
+                <div className="about-card-body">
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Location</span>
+                    <span className="about-stat-val">Salt Lake City, UT</span>
+                  </div>
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Current role</span>
+                    <span className="about-stat-val">Founder, jeffe.ai</span>
+                  </div>
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Also at</span>
+                    <span className="about-stat-val">Sr. Director, WeLink</span>
+                  </div>
+                  <div className="about-card-divider" />
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">MBA</span>
+                    <span className="about-stat-val">Rutgers University</span>
+                  </div>
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Finance · Strategy · Stats</span>
+                    <span className="about-stat-val">2008–2009</span>
+                  </div>
+                  <div className="about-card-divider" />
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">BA, Info Systems</span>
+                    <span className="about-stat-val">Weber State</span>
+                  </div>
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Mandarin Chinese</span>
+                    <span className="about-stat-val">1993–1997</span>
+                  </div>
+                  <div className="about-card-divider" />
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Patents</span>
+                    <span className="about-stat-val">2</span>
+                  </div>
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Ironman</span>
+                    <span className="about-stat-val">FL &apos;16, &apos;18, &apos;19</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="about-card" style={{ marginTop: 12 }}>
+                <div className="about-card-header">Tech Fluency</div>
+                <div className="about-card-body" style={{ gap: 8 }}>
+                  {[
+                    'AWS (Bedrock, Lambda, DynamoDB, Amplify)',
+                    'Python · TypeScript · SQL',
+                    'Next.js · React',
+                    'Apache Spark · Databricks',
+                    'Machine Learning · LLM Orchestration',
+                    'Multi-tenant SaaS Architecture',
+                    'CloudFormation · IAM · Security',
+                  ].map(tech => (
+                    <div key={tech} className="expertise-item" style={{ fontSize: 12, color: 'var(--text2)' }}>
+                      {tech}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Case Studies ────────────────────────────────────── */}
+      <section className="section" id="work">
+        <div className="container">
+          <p className="section-label">02 — Selected Work</p>
+          <h2 className="section-title" style={{ marginBottom: 48 }}>
+            Platforms built,
+            <span style={{ color: 'var(--accent)' }}> problems solved.</span>
+          </h2>
+
+          <div className="work-grid">
+            {/* jeffe.ai */}
+            <div className="case-card" style={{ marginBottom: 16 }}>
+              <div className="case-card-accent" style={{ background: 'var(--accent)' }} />
+              <div className="case-card-inner">
+                <div>
+                  <div className="case-number">01 / 03</div>
+                  <div className="case-title">jeffe.ai</div>
+                  <div className="case-subtitle">AI Workforce Platform · 2023–Present</div>
+                  <p className="case-body">
+                    Multi-tenant SaaS platform that provisions autonomous AI agents with real
+                    AWS tool access. Organizations deploy supervisor and specialist agents
+                    that can run scripts, query databases, manage infrastructure, and
+                    orchestrate multi-step workflows — all within a tenant-isolated security
+                    boundary. Built solo as founder and principal engineer.
+                  </p>
+                  <div className="case-tags">
+                    {['Next.js 15', 'AWS Amplify', 'Amazon Bedrock', 'DynamoDB', 'Lambda', 'CloudFormation', 'TypeScript'].map(t => (
+                      <span key={t} className="case-tag">{t}</span>
+                    ))}
+                  </div>
+                </div>
+                <div className="case-metrics">
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--accent)' }}>Multi</div>
+                    <div className="case-metric-label">Tenant SaaS</div>
+                  </div>
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--accent)' }}>AWS</div>
+                    <div className="case-metric-label">Native architecture</div>
+                  </div>
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--accent)' }}>Solo</div>
+                    <div className="case-metric-label">Founder + engineer</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* WeLink */}
+            <div className="case-card" style={{ marginBottom: 16 }}>
+              <div className="case-card-accent" style={{ background: 'var(--cyan)' }} />
+              <div className="case-card-inner">
+                <div>
+                  <div className="case-number">02 / 03</div>
+                  <div className="case-title">WeLink — Enterprise Data Platform</div>
+                  <div className="case-subtitle" style={{ color: 'var(--cyan)' }}>Sr. Director of Data Engineering · 2022–Present</div>
+                  <p className="case-body">
+                    Architected and led the build of WeLink&apos;s enterprise data platform — a
+                    unified, AI-augmented data foundation that powers the company&apos;s strategy
+                    of replacing four major SaaS vendors with internally built platforms:
+                    <strong style={{ color: 'var(--text1)' }}> Salesforce, HubSpot, Twilio, and NICE xOne.</strong>
+                  </p>
+                  <p className="case-body">
+                    The platform ingests and unifies customer data across every touchpoint,
+                    driving AI-powered segmentation, predictive modeling, and automated
+                    workflows that would otherwise require expensive third-party tooling.
+                    By owning the data layer — built on Apache Spark, Databricks, and AWS —
+                    WeLink gained the architectural leverage to build CRM, campaign automation,
+                    communications orchestration, and contact center intelligence in-house,
+                    tailored precisely to the business rather than constrained by vendor
+                    roadmaps or seat-based pricing.
+                  </p>
+                  <p className="case-body">
+                    The HubSpot replacement alone — a full campaign automation suite built
+                    with a team of two — saves <strong style={{ color: 'var(--text1)' }}>$144K per year</strong> and
+                    reached 100% internal adoption within 90 days. AWS infrastructure
+                    optimization delivered an additional <strong style={{ color: 'var(--text1)' }}>25% reduction</strong> in
+                    cloud spend.
+                  </p>
+                  <div className="case-tags">
+                    {['Apache Spark', 'Databricks', 'Python', 'AWS', 'AI/ML', 'CDP Architecture', 'CRM', 'Campaign Automation', 'Twilio Replacement', 'Contact Center', 'FinOps'].map(t => (
+                      <span key={t} className="case-tag">{t}</span>
+                    ))}
+                  </div>
+                </div>
+                <div className="case-metrics">
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>4</div>
+                    <div className="case-metric-label">Enterprise vendors replaced</div>
+                  </div>
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>$144K</div>
+                    <div className="case-metric-label">Annual savings (HubSpot alone)</div>
+                  </div>
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>25%</div>
+                    <div className="case-metric-label">AWS cost reduction</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Air2Data */}
+            <div className="case-card">
+              <div className="case-card-accent" style={{ background: '#a78bfa' }} />
+              <div className="case-card-inner">
+                <div>
+                  <div className="case-number">03 / 03</div>
+                  <div className="case-title">Air2Data</div>
+                  <div className="case-subtitle" style={{ color: '#a78bfa' }}>Co-founder · Wi-Fi Hospitality Platform</div>
+                  <p className="case-body">
+                    Co-founded and built a Wi-Fi hospitality platform from 0 to 250+ hotel
+                    deployments. Architected the core product, managed customer acquisition,
+                    and led the engineering team through scale. Filed a patent for mobile
+                    wireless network access technology that underpinned the platform&apos;s
+                    unique capabilities.
+                  </p>
+                  <div className="case-tags">
+                    {['Co-founder', 'Platform Architecture', '0→1 Build', 'Patent Filed', 'Hospitality Tech'].map(t => (
+                      <span key={t} className="case-tag">{t}</span>
+                    ))}
+                  </div>
+                </div>
+                <div className="case-metrics">
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: '#a78bfa' }}>250+</div>
+                    <div className="case-metric-label">Hotel deployments</div>
+                  </div>
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: '#a78bfa' }}>1</div>
+                    <div className="case-metric-label">Patent filed</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Career ──────────────────────────────────────────── */}
+      <section className="section" id="career">
+        <div className="container">
+          <p className="section-label">03 — Career</p>
+          <h2 className="section-title" style={{ marginBottom: 56 }}>
+            25 years of
+            <span style={{ color: 'var(--accent)' }}> building.</span>
+          </h2>
+
+          <div className="timeline">
+            <div className="timeline-item">
+              <div className="timeline-year">2023–Now</div>
+              <div className="timeline-dot active" />
+              <div className="timeline-content">
+                <div className="timeline-title">Founder & Principal Engineer</div>
+                <div className="timeline-company">jeffe.ai</div>
+                <div className="timeline-desc">
+                  Building a multi-tenant AI workforce platform on AWS. Sole engineer and founder.
+                  Responsible for architecture, backend, frontend, infrastructure, and go-to-market.
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-year">2022–Now</div>
+              <div className="timeline-dot active" />
+              <div className="timeline-content">
+                <div className="timeline-title">Sr. Director, Data Engineering, DS/ML & AI</div>
+                <div className="timeline-company">WeLink · Lehi, UT</div>
+                <div className="timeline-desc">
+                  Architecting WeLink&apos;s enterprise data platform strategy — designing the unified,
+                  AI-augmented data layer that powers internal replacements for Salesforce, HubSpot,
+                  Twilio, and NICE xOne. Built on Apache Spark, Databricks, and AWS, the platform
+                  enables AI-driven customer segmentation, predictive modeling, campaign automation,
+                  communications orchestration, and contact center intelligence — all owned and operated
+                  in-house. Delivered $144K/yr in savings on the HubSpot replacement alone, achieved
+                  25% reduction in AWS infrastructure spend, and eliminated dependency on four major
+                  enterprise SaaS vendors.
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-year">Prior</div>
+              <div className="timeline-dot" />
+              <div className="timeline-content">
+                <div className="timeline-title">VP / Director, Data Science & ML</div>
+                <div className="timeline-company">Snap One</div>
+                <div className="timeline-desc">
+                  Built and led Data Science and Machine Learning programs for smart home technology company.
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-year">Prior</div>
+              <div className="timeline-dot" />
+              <div className="timeline-content">
+                <div className="timeline-title">Data Science Program Leadership</div>
+                <div className="timeline-company">Symantec / Convirza</div>
+                <div className="timeline-desc">
+                  Built and scaled data science programs across enterprise security and marketing
+                  analytics verticals.
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-year">~11 yrs</div>
+              <div className="timeline-dot" />
+              <div className="timeline-content">
+                <div className="timeline-title">Engineering Director, R&D (China) + Senior IC Roles</div>
+                <div className="timeline-company">LANDesk Software</div>
+                <div className="timeline-desc">
+                  11-year tenure culminating in leading 100+ engineers in Beijing R&D center.
+                  Filed an OS driver deployment patent. Grew from individual contributor to
+                  executive engineering leadership.
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-year">Founded</div>
+              <div className="timeline-dot" />
+              <div className="timeline-content">
+                <div className="timeline-title">Co-Founder</div>
+                <div className="timeline-company">Air2Data</div>
+                <div className="timeline-desc">
+                  Co-founded Wi-Fi hospitality platform. 250+ hotel deployments. Filed mobile
+                  wireless network access patent. Led product, engineering, and growth from 0→1.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Expertise ───────────────────────────────────────── */}
+      <section className="section">
+        <div className="container">
+          <p className="section-label">04 — Expertise</p>
+          <h2 className="section-title" style={{ marginBottom: 48 }}>
+            Where I create
+            <span style={{ color: 'var(--accent)' }}> the most value.</span>
+          </h2>
+
+          <div className="expertise-grid">
+            <div className="expertise-card">
+              <span className="expertise-icon">⚡</span>
+              <div className="expertise-title">AI & ML Platform Architecture</div>
+              <div className="expertise-items">
+                {[
+                  'LLM orchestration (Bedrock, Claude)',
+                  'Autonomous agent design',
+                  'Multi-agent workflows',
+                  'RAG & memory architecture',
+                  'AI product from 0→1',
+                ].map(item => (
+                  <div key={item} className="expertise-item">{item}</div>
+                ))}
+              </div>
+            </div>
+
+            <div className="expertise-card">
+              <span className="expertise-icon">🏗️</span>
+              <div className="expertise-title">Data Engineering & Infrastructure</div>
+              <div className="expertise-items">
+                {[
+                  'AWS data architecture',
+                  'Apache Spark / Databricks',
+                  'Data pipeline design',
+                  'Cost optimization (-25% at WeLink)',
+                  'Real-time + batch processing',
+                ].map(item => (
+                  <div key={item} className="expertise-item">{item}</div>
+                ))}
+              </div>
+            </div>
+
+            <div className="expertise-card">
+              <span className="expertise-icon">🎯</span>
+              <div className="expertise-title">Engineering Leadership</div>
+              <div className="expertise-items">
+                {[
+                  '100+ engineers led (Beijing R&D)',
+                  'Team building from 0→scale',
+                  'VP / C-suite experience',
+                  'Cross-cultural leadership',
+                  'Hiring & org design',
+                ].map(item => (
+                  <div key={item} className="expertise-item">{item}</div>
+                ))}
+              </div>
+            </div>
+
+            <div className="expertise-card">
+              <span className="expertise-icon">☁️</span>
+              <div className="expertise-title">AWS Cloud Architecture</div>
+              <div className="expertise-items">
+                {[
+                  'Multi-tenant SaaS on AWS',
+                  'IAM & security design',
+                  'CloudFormation / Amplify',
+                  'Lambda, DynamoDB, Bedrock',
+                  'Cost governance & FinOps',
+                ].map(item => (
+                  <div key={item} className="expertise-item">{item}</div>
+                ))}
+              </div>
+            </div>
+
+            <div className="expertise-card">
+              <span className="expertise-icon">🚀</span>
+              <div className="expertise-title">Product & Platform Strategy</div>
+              <div className="expertise-items">
+                {[
+                  'SaaS product development',
+                  'Build vs. buy decisions',
+                  'GTM & pricing strategy',
+                  'AWS Marketplace experience',
+                  'Founding-to-scale arc',
+                ].map(item => (
+                  <div key={item} className="expertise-item">{item}</div>
+                ))}
+              </div>
+            </div>
+
+            <div className="expertise-card">
+              <span className="expertise-icon">📊</span>
+              <div className="expertise-title">Data Science & Analytics</div>
+              <div className="expertise-items">
+                {[
+                  'ML program leadership',
+                  'Python · SQL · Spark',
+                  'Predictive modeling',
+                  'Marketing analytics',
+                  'Enterprise security analytics',
+                ].map(item => (
+                  <div key={item} className="expertise-item">{item}</div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Contact ─────────────────────────────────────────── */}
+      <section className="contact-section" id="contact">
+        <div className="contact-glow" />
+        <div className="container" style={{ position: 'relative' }}>
+          <p className="section-label" style={{ justifyContent: 'center' }}>05 — Contact</p>
+          <h2 className="contact-title">
+            Let&apos;s<span> talk.</span>
+          </h2>
+          <p className="contact-sub">
+            Exploring executive engineering, VP/CTO, and CDO opportunities.
+            Also open to advisory and fractional roles.
+          </p>
+          <div className="contact-links">
+            <a className="contact-link primary" href="mailto:jeffhallj@gmail.com">
+              jeffhallj@gmail.com
+            </a>
+            <a
+              className="contact-link"
+              href="https://www.linkedin.com/in/jeff-hall-io"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+            <a
+              className="contact-link"
+              href="https://jeffe.ai"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              jeffe.ai ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Footer ──────────────────────────────────────────── */}
+      <footer className="footer">
+        <div className="container">
+          <div className="footer-inner">
+            <div className="footer-name">Jeff Hall</div>
+            <div className="footer-copy">
+              Salt Lake City, UT · jeffhallj@gmail.com
+            </div>
+          </div>
+        </div>
+      </footer>
+    </>
   );
 }
