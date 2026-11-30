@@ -42,17 +42,17 @@ export default function Home() {
           </h1>
 
           <p className="hero-tagline animate-fade-up delay-3">
-            Building AI-powered platforms that transform how organizations work —
-            from founding a multi-tenant AI workforce product to leading data
-            engineering at scale.
+            Enterprise data foundations that enable AI-powered transformation —
+            replacing legacy platforms, closing virtuous data loops, and turning
+            analytics into measurable company growth.
           </p>
 
           <div className="hero-roles animate-fade-up delay-4">
-            <span className="hero-role">Engineering Executive</span>
+            <span className="hero-role">Data & Analytics Executive</span>
+            <span className="hero-role-dot" />
+            <span className="hero-role">AI Platform Builder</span>
             <span className="hero-role-dot" />
             <span className="hero-role">Platform Architect</span>
-            <span className="hero-role-dot" />
-            <span className="hero-role">AI Pioneer</span>
             <span className="hero-role-dot" />
             <span className="hero-role">3× Ironman</span>
           </div>
@@ -124,20 +124,23 @@ export default function Home() {
               </h2>
 
               <p className="about-body">
-                Over <strong>25 years</strong> building software teams and data-driven products,
-                I&apos;ve focused on one thing: turning emerging technology into operational
-                leverage. From co-founding <strong>Air2Data</strong> — a Wi-Fi hospitality
-                platform deployed across 250+ hotels — to leading <strong>100+ engineers</strong> in
-                Beijing, I&apos;ve scaled teams and products across every phase of company growth.
+                Every meaningful transformation starts with the same foundation: trustworthy,
+                unified data. I build enterprise data platforms — the kind that collapse silos,
+                eliminate vendor dependency, and give organizations a single source of truth across
+                every domain. At <strong>WeLink</strong>, that foundation powered the replacement
+                of <strong>four major SaaS platforms</strong> (Salesforce, HubSpot, Twilio,
+                NICE xOne) with internally built, AI-augmented systems — delivering
+                <strong> $144K/yr in savings</strong> and <strong>25% AWS cost reduction</strong>
+                while giving the business capabilities no vendor could match.
               </p>
 
               <p className="about-body">
-                At <strong>WeLink</strong>, I replaced HubSpot with a custom Campaign Manager
-                that saved <strong>$144K per year</strong>, built with a team of two. Today,
-                as founder of <strong>jeffe.ai</strong>, I&apos;m building a multi-tenant AI
-                workforce platform that provisions autonomous AI agents with real AWS tool
-                access — giving organizations the ability to delegate complex data and
-                infrastructure work to AI.
+                AI is the multiplier. At <strong>jeffe.ai</strong>, I&apos;m industrializing
+                generative and agentic AI — deploying autonomous agents that act on data, not
+                just surface it. The result is a virtuous cycle: better data enables smarter AI,
+                smarter AI surfaces better decisions, better decisions generate richer data. When
+                that loop is closed against company growth objectives, the platform stops being an
+                IT asset and becomes a competitive engine.
               </p>
 
               <p className="about-body">
@@ -150,22 +153,22 @@ export default function Home() {
                 <div className="pillar">
                   <span className="pillar-icon">01</span>
                   <div>
-                    <div className="pillar-title">Outcomes over output</div>
-                    <div className="pillar-desc">Engineering exists to create business value. Velocity without direction is just noise.</div>
+                    <div className="pillar-title">Data as foundation</div>
+                    <div className="pillar-desc">AI without unified, trusted data is noise. The platform starts with the data layer — governance, pipelines, and a single source of truth.</div>
                   </div>
                 </div>
                 <div className="pillar">
                   <span className="pillar-icon">02</span>
                   <div>
-                    <div className="pillar-title">Systems that scale humans</div>
-                    <div className="pillar-desc">The best technology doesn&apos;t replace people — it multiplies what they can accomplish.</div>
+                    <div className="pillar-title">AI as the multiplier</div>
+                    <div className="pillar-desc">The right AI layer turns a data platform into a decision engine — replacing expensive vendors and surfacing insights that compound over time.</div>
                   </div>
                 </div>
                 <div className="pillar">
                   <span className="pillar-icon">03</span>
                   <div>
-                    <div className="pillar-title">Move fast with guardrails</div>
-                    <div className="pillar-desc">Speed is a competitive advantage. So is trust. Great architecture delivers both.</div>
+                    <div className="pillar-title">Virtuous cycles close the loop</div>
+                    <div className="pillar-desc">Better data → smarter AI → better decisions → richer data. When this loop is tied to company objectives, the platform becomes a growth engine.</div>
                   </div>
                 </div>
               </div>
@@ -506,54 +509,56 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="timeline-item">
+            <div style={{ marginTop: 40, marginBottom: 8, paddingLeft: 'calc(72px + 24px)' }}>
+              <span style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--text3)', fontFamily: 'var(--font-mono)' }}>
+                Earlier Career
+              </span>
+            </div>
+
+            <div className="timeline-item" style={{ opacity: 0.55 }}>
               <div className="timeline-year">Prior</div>
               <div className="timeline-dot" />
               <div className="timeline-content">
                 <div className="timeline-title">VP / Director, Data Science & ML</div>
-                <div className="timeline-company">Snap One</div>
+                <div className="timeline-company">Snap One · Consumer Electronics</div>
                 <div className="timeline-desc">
-                  Built and led Data Science and Machine Learning programs for smart home technology company.
+                  Built Data Science and ML programs from 0→1 for a smart home technology company — predictive modeling, ML platform, experimentation, and team scaling.
                 </div>
               </div>
             </div>
 
-            <div className="timeline-item">
+            <div className="timeline-item" style={{ opacity: 0.55 }}>
               <div className="timeline-year">Prior</div>
               <div className="timeline-dot" />
               <div className="timeline-content">
                 <div className="timeline-title">Data Science Program Leadership</div>
                 <div className="timeline-company">Symantec / Convirza</div>
                 <div className="timeline-desc">
-                  Built and scaled data science programs across enterprise security and marketing
-                  analytics verticals.
+                  Built and scaled data science programs across enterprise security analytics and marketing analytics verticals.
                 </div>
               </div>
             </div>
 
-            <div className="timeline-item">
+            <div className="timeline-item" style={{ opacity: 0.55 }}>
               <div className="timeline-year">~11 yrs</div>
               <div className="timeline-dot" />
               <div className="timeline-content">
                 <div className="timeline-title">Engineering Director, R&D (China) + Senior IC Roles</div>
                 <div className="timeline-company">LANDesk Software</div>
                 <div className="timeline-desc">
-                  11-year tenure culminating in leading 100+ engineers in Beijing R&D center.
-                  Filed an OS driver deployment patent. Grew from individual contributor to
-                  executive engineering leadership.
+                  11-year tenure culminating in leading 100+ engineers in Beijing R&D center. Filed OS driver deployment patent. IC to executive arc.
                 </div>
               </div>
             </div>
 
-            <div className="timeline-item">
+            <div className="timeline-item" style={{ opacity: 0.55 }}>
               <div className="timeline-year">Founded</div>
               <div className="timeline-dot" />
               <div className="timeline-content">
                 <div className="timeline-title">Co-Founder</div>
                 <div className="timeline-company">Air2Data</div>
                 <div className="timeline-desc">
-                  Co-founded Wi-Fi hospitality platform. 250+ hotel deployments. Filed mobile
-                  wireless network access patent. Led product, engineering, and growth from 0→1.
+                  Wi-Fi hospitality platform — 250+ hotel deployments, mobile wireless network access patent filed.
                 </div>
               </div>
             </div>
@@ -572,7 +577,7 @@ export default function Home() {
 
           <div className="expertise-grid">
             <div className="expertise-card">
-              <span className="expertise-icon">⚡</span>
+              <span className="expertise-icon">01</span>
               <div className="expertise-title">AI & ML Platform Architecture</div>
               <div className="expertise-items">
                 {[
@@ -588,7 +593,7 @@ export default function Home() {
             </div>
 
             <div className="expertise-card">
-              <span className="expertise-icon">🏗️</span>
+              <span className="expertise-icon">02</span>
               <div className="expertise-title">Data Engineering & Infrastructure</div>
               <div className="expertise-items">
                 {[
@@ -604,7 +609,7 @@ export default function Home() {
             </div>
 
             <div className="expertise-card">
-              <span className="expertise-icon">🎯</span>
+              <span className="expertise-icon">03</span>
               <div className="expertise-title">Engineering Leadership</div>
               <div className="expertise-items">
                 {[
@@ -620,7 +625,7 @@ export default function Home() {
             </div>
 
             <div className="expertise-card">
-              <span className="expertise-icon">☁️</span>
+              <span className="expertise-icon">04</span>
               <div className="expertise-title">AWS Cloud Architecture</div>
               <div className="expertise-items">
                 {[
@@ -636,7 +641,7 @@ export default function Home() {
             </div>
 
             <div className="expertise-card">
-              <span className="expertise-icon">🚀</span>
+              <span className="expertise-icon">05</span>
               <div className="expertise-title">Product & Platform Strategy</div>
               <div className="expertise-items">
                 {[
@@ -652,7 +657,7 @@ export default function Home() {
             </div>
 
             <div className="expertise-card">
-              <span className="expertise-icon">📊</span>
+              <span className="expertise-icon">06</span>
               <div className="expertise-title">Data Science & Analytics</div>
               <div className="expertise-items">
                 {[
@@ -679,8 +684,9 @@ export default function Home() {
             Let&apos;s<span> talk.</span>
           </h2>
           <p className="contact-sub">
-            Exploring executive engineering, VP/CTO, and CDO opportunities.
-            Also open to advisory and fractional roles.
+            Exploring VP of Data & Analytics, CDO, and VP/CTO opportunities.
+            Particularly interested in organizations building the data foundation
+            for AI-driven transformation at scale.
           </p>
           <div className="contact-links">
             <a className="contact-link primary" href="mailto:jeffhallj@gmail.com">
