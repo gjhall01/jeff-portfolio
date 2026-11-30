@@ -89,7 +89,7 @@ export default function Home() {
         <div className="container">
           <div className="metrics-grid">
             <div className="metric-item">
-              <div className="metric-value">$144K</div>
+              <div className="metric-value">$444K+</div>
               <div className="metric-label">Annual savings delivered</div>
             </div>
             <div className="metric-item">
@@ -129,9 +129,10 @@ export default function Home() {
                 eliminate vendor dependency, and give organizations a single source of truth across
                 every domain. At <strong>WeLink</strong>, that foundation powered the replacement
                 of <strong>four major SaaS platforms</strong> (Salesforce, HubSpot, Twilio,
-                NICE xOne) with internally built, AI-augmented systems — delivering
-                <strong> $144K/yr in savings</strong> and <strong>25% AWS cost reduction</strong>
-                while giving the business capabilities no vendor could match.
+                NICE xOne) with internally built, AI-augmented systems — saving
+                <strong> $300K/yr on Salesforce alone</strong>, <strong>$444K+/yr total</strong>,
+                and cutting AWS infrastructure spend by <strong>35%</strong>, while augmenting
+                IT teams with AI agents and giving the business capabilities no vendor could match.
               </p>
 
               <p className="about-body">
@@ -401,30 +402,31 @@ export default function Home() {
                     roadmaps or seat-based pricing.
                   </p>
                   <p className="case-body">
-                    The HubSpot replacement alone — a full campaign automation suite built
-                    with a team of two — saves <strong style={{ color: 'var(--text1)' }}>$144K per year</strong> and
-                    reached 100% internal adoption within 90 days. AWS infrastructure
-                    optimization delivered an additional <strong style={{ color: 'var(--text1)' }}>25% reduction</strong> in
-                    cloud spend.
+                    Salesforce replacement delivered <strong style={{ color: 'var(--text1)' }}>$300K/yr in savings</strong>.
+                    HubSpot Campaign Manager — built with a team of two — saves an additional
+                    <strong style={{ color: 'var(--text1)' }}> $144K/yr</strong> and hit 100% internal adoption within 90 days.
+                    AWS FinOps governance cut cloud infrastructure spend by <strong style={{ color: 'var(--text1)' }}>35%</strong>.
+                    Beyond cost: IT teams are now augmented by autonomous AI agents, enabling the
+                    company to move faster without scaling headcount.
                   </p>
                   <div className="case-tags">
-                    {['Apache Spark', 'Databricks', 'Python', 'AWS', 'AI/ML', 'CDP Architecture', 'CRM', 'Campaign Automation', 'Twilio Replacement', 'Contact Center', 'FinOps'].map(t => (
+                    {['Apache Spark', 'Databricks', 'Python', 'AWS', 'AI/ML', 'CDP Architecture', 'CRM', 'Campaign Automation', 'Agentic AI', 'Contact Center', 'FinOps'].map(t => (
                       <span key={t} className="case-tag">{t}</span>
                     ))}
                   </div>
                 </div>
                 <div className="case-metrics">
                   <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>$444K+</div>
+                    <div className="case-metric-label">Annual savings (vendors replaced)</div>
+                  </div>
+                  <div className="case-metric">
+                    <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>35%</div>
+                    <div className="case-metric-label">AWS infrastructure cost reduction</div>
+                  </div>
+                  <div className="case-metric">
                     <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>4</div>
                     <div className="case-metric-label">Enterprise vendors replaced</div>
-                  </div>
-                  <div className="case-metric">
-                    <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>$144K</div>
-                    <div className="case-metric-label">Annual savings (HubSpot alone)</div>
-                  </div>
-                  <div className="case-metric">
-                    <div className="case-metric-val" style={{ color: 'var(--cyan)' }}>25%</div>
-                    <div className="case-metric-label">AWS cost reduction</div>
                   </div>
                 </div>
               </div>
@@ -502,9 +504,9 @@ export default function Home() {
                   Twilio, and NICE xOne. Built on Apache Spark, Databricks, and AWS, the platform
                   enables AI-driven customer segmentation, predictive modeling, campaign automation,
                   communications orchestration, and contact center intelligence — all owned and operated
-                  in-house. Delivered $144K/yr in savings on the HubSpot replacement alone, achieved
-                  25% reduction in AWS infrastructure spend, and eliminated dependency on four major
-                  enterprise SaaS vendors.
+                  in-house. Replaced Salesforce ($300K/yr savings), HubSpot ($144K/yr), Twilio, and
+                  NICE xOne. Cut AWS infrastructure spend by 35%. Augmented IT teams with autonomous
+                  AI agents — enabling the company to move faster without scaling headcount.
                 </div>
               </div>
             </div>
@@ -600,7 +602,7 @@ export default function Home() {
                   'AWS data architecture',
                   'Apache Spark / Databricks',
                   'Data pipeline design',
-                  'Cost optimization (-25% at WeLink)',
+                  'Cost optimization (-35% at WeLink)',
                   'Real-time + batch processing',
                 ].map(item => (
                   <div key={item} className="expertise-item">{item}</div>
