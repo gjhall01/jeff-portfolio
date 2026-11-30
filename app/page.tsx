@@ -303,6 +303,15 @@ export default function Home() {
                     <span className="about-stat-key">Ironman</span>
                     <span className="about-stat-val">FL &apos;16, &apos;18, &apos;19</span>
                   </div>
+                  <div className="about-card-divider" />
+                  <div className="about-stat-row">
+                    <span className="about-stat-key">Outside</span>
+                    <span className="about-stat-val">Snowboarder · Road cyclist</span>
+                  </div>
+                  <div className="about-stat-row">
+                    <span className="about-stat-key" />
+                    <span className="about-stat-val">Side by side trails · Camping</span>
+                  </div>
                 </div>
               </div>
 
